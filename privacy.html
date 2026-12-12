@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Privacy Policy — AT2K Shorts Studio | AT2K มินิมอลความรู้ (@at2k.official)</title>
+  <meta name="description" content="Privacy Policy for AT2K Shorts Studio operated by AT2K มินิมอลความรู้ (@at2k.official), detailing OAuth scopes, local token storage, and data protection practices.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Mitr:wght@400;500;600&family=Sarabun:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand-link" href="./">
+        <span class="brand-badge">AT2K</span>
+        <span class="brand-title">AT2K Shorts Studio</span>
+      </a>
+      <nav class="site-nav" aria-label="Primary navigation">
+        <a href="./">App Info</a>
+        <a href="privacy.html" aria-current="page">Privacy Policy</a>
+        <a href="terms.html">Terms of Service</a>
+        <a href="data-deletion.html">Data Deletion</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="page-main">
+    <section class="hero-card">
+      <span class="pill-tag">Legal Documentation</span>
+      <h1>Privacy Policy</h1>
+      <p class="hero-subtitle">
+        This Privacy Policy explains how <strong>AT2K Shorts Studio</strong>, operated by
+        <strong>AT2K มินิมอลความรู้ (<code>@at2k.official</code>)</strong>, accesses, uses, stores, and deletes
+        data obtained through official platform APIs.
+      </p>
+      <div class="meta-strip">
+        <span><strong>Application:</strong> AT2K Shorts Studio</span>
+        <span><strong>Effective Date:</strong> December 12, 2026</span>
+        <span><strong>Last Updated:</strong> December 12, 2026</span>
+        <span><strong>Contact:</strong> <a href="mailto:aek_toonarmy@hotmail.com">aek_toonarmy@hotmail.com</a></span>
+      </div>
+    </section>
+
+    <section class="content-card">
+      <h2>1. Operator &amp; Scope of Application</h2>
+      <p>
+        <strong>AT2K Shorts Studio</strong> is an internal, single-creator desktop/CLI publishing studio operated
+        exclusively by the owner of <strong>AT2K มินิมอลความรู้ (<code>@at2k.official</code>)</strong>. The application
+        is used strictly to upload, publish, and monitor original short-form educational videos owned by AT2K across
+        its official social media channels.
+      </p>
+      <ul>
+        <li>AT2K Shorts Studio does <strong>not</strong> accept public user sign-ups or third-party user accounts.</li>
+        <li>This informational website (<code>https://toonarmys.github.io/at2k-site/</code>) is a static site and does <strong>not</strong> set tracking cookies, run analytics scripts, serve advertisements, or collect personal data from visitors.</li>
+      </ul>
+    </section>
+
+    <section class="content-card">
+      <h2>2. Information &amp; API Permissions Accessed</h2>
+      <p>
+        When the authorized channel owner authenticates AT2K's official accounts via OAuth 2.0, AT2K Shorts Studio
+        requests only the minimum permissions required for video publishing and channel performance reporting:
+      </p>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>Platform</th>
+              <th>OAuth Scopes / Permissions</th>
+              <th>Strict Purpose of Use</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>Meta / Facebook Graph API (v21.0)</strong></td>
+              <td>
+                <code>pages_show_list</code><br>
+                <code>pages_read_engagement</code><br>
+                <code>pages_manage_posts</code><br>
+                <code>publish_video</code>
+              </td>
+              <td>
+                Identify the authorized official AT2K Facebook Page (Page ID: <code>1551891611334012</code>), upload
+                and publish original Facebook Reels, poll video processing status, and retrieve Page-level video
+                engagement metrics.
+              </td>
+            </tr>
+            <tr>
+              <td><strong>TikTok Content Posting API (v2)</strong></td>
+              <td>
+                <code>user.info.basic</code><br>
+                <code>video.upload</code><br>
+                <code>video.publish</code>
+              </td>
+              <td>
+                Authenticate the official AT2K TikTok account (<code>@at2k.official</code>), upload original video files
+                via chunked <code>FILE_UPLOAD</code>, publish posts, and query publish status.
+              </td>
+            </tr>
+            <tr>
+              <td><strong>Google / YouTube API Services</strong></td>
+              <td>
+                <code>youtube.upload</code><br>
+                <code>youtube.force-ssl</code><br>
+                <code>youtube.readonly</code><br>
+                <code>yt-analytics.readonly</code>
+              </td>
+              <td>
+                Upload original YouTube Shorts to the official AT2K channel, configure video metadata (title,
+                description, tags, privacy/schedule), and sync channel-level analytics for editorial review.
+              </td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+      <p>
+        <strong>Data Collected:</strong> Solely OAuth 2.0 credentials (<code>access_token</code>,
+        <code>refresh_token</code>, expiration timestamps, granted scopes), owned account/page identifiers
+        (<code>open_id</code>, <code>page_id</code>, channel ID), uploaded video IDs/permalinks, and aggregate
+        video performance statistics (views, likes, comments, shares, watch metrics). We do <strong>not</strong>
+        collect personal messages, private follower data, or end-user profile data from viewers.
+      </p>
+    </section>
+
+    <section class="content-card">
+      <h2>3. How We Use Accessed Data</h2>
+      <p>Accessed API data is used exclusively to:</p>
+      <ul>
+        <li>Authenticate and maintain authorized sessions for AT2K's own official channels;</li>
+        <li>Upload, publish, and verify delivery status of original AT2K educational videos;</li>
+        <li>Prevent duplicate uploads using idempotency keys and local delivery state records;</li>
+        <li>Review aggregate content performance to improve future AT2K educational episodes.</li>
+      </ul>
+      <p>
+        We <strong>never</strong> sell, rent, trade, or disclose API data to third parties, data brokers, or
+        advertising networks, and we do not use API data to train generalized artificial intelligence or machine
+        learning models.
+      </p>
+    </section>
+
+    <section class="content-card">
+      <h2>4. Google API Services User Data Policy (Limited Use)</h2>
+      <div class="callout">
+        <p class="callout-title">Google Limited Use Disclosure</p>
+        <p>
+          AT2K Shorts Studio's use and transfer of information received from Google APIs will adhere to the
+          <a href="https://developers.google.com/terms/api-services-user-data-policy" target="_blank" rel="noopener noreferrer">Google API Services User Data Policy</a>,
+          including the Limited Use requirements. Access to YouTube Data and YouTube Analytics APIs is restricted
+          strictly to publishing and measuring performance of AT2K's own authorized channel.
+        </p>
+      </div>
+    </section>
+
+    <section class="content-card">
+      <h2>5. Data Storage, Security &amp; Retention</h2>
+      <ul>
+        <li><strong>Local-Only Storage:</strong> OAuth tokens and publishing records are stored strictly locally on the channel owner's private workstation (untracked local token vault excluded from version control via <code>.gitignore</code>). No remote database or third-party cloud server stores OAuth credentials.</li>
+        <li><strong>Transport Security:</strong> All API requests and OAuth exchanges are transmitted exclusively over HTTPS/TLS, using PKCE (<code>S256</code>) where supported by the platform.</li>
+        <li><strong>Retention Period:</strong> OAuth tokens are retained only while actively required for publishing to AT2K's official channels. Local delivery logs and aggregate analytics snapshots are retained solely for internal editorial bookkeeping and are purged immediately upon revocation or deletion request.</li>
+      </ul>
+    </section>
+
+    <section class="content-card">
+      <h2>6. Third-Party Platform Policies</h2>
+      <p>
+        Content published by AT2K Shorts Studio is hosted on third-party platforms governed by their respective
+        terms and privacy policies:
+      </p>
+      <ul>
+        <li><a href="https://www.facebook.com/privacy/policy/" target="_blank" rel="noopener noreferrer">Meta Privacy Policy</a></li>
+        <li><a href="https://www.tiktok.com/legal/privacy-policy" target="_blank" rel="noopener noreferrer">TikTok Privacy Policy</a></li>
+        <li><a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Google Privacy Policy</a> &amp; <a href="https://www.youtube.com/t/terms" target="_blank" rel="noopener noreferrer">YouTube Terms of Service</a></li>
+      </ul>
+    </section>
+
+    <section class="content-card">
+      <h2>7. User Rights, Revocation &amp; Data Deletion</h2>
+      <p>
+        Any authorized account owner may revoke AT2K Shorts Studio's API permissions at any time through Facebook,
+        TikTok, or Google account settings, or request immediate deletion of all locally stored tokens and metadata.
+        Full step-by-step instructions are published on our
+        <a href="data-deletion.html">User Data Deletion Instructions</a> page.
+      </p>
+    </section>
+
+    <section class="content-card">
+      <h2>8. Children's Privacy &amp; Policy Updates</h2>
+      <p>
+        AT2K Shorts Studio is an internal creator tool not directed at children under 13 and does not knowingly
+        collect personal information from children. We may update this Privacy Policy periodically to reflect
+        changes in platform API requirements; the "Last Updated" date at the top of this page indicates the latest
+        revision.
+      </p>
+    </section>
+
+    <section class="content-card">
+      <h2>9. Contact Information</h2>
+      <p>
+        For questions, privacy inquiries, or data deletion requests regarding AT2K Shorts Studio, please contact:
+      </p>
+      <ul>
+        <li><strong>Operator:</strong> AT2K มินิมอลความรู้ (<code>@at2k.official</code>)</li>
+        <li><strong>Email:</strong> <a href="mailto:aek_toonarmy@hotmail.com">aek_toonarmy@hotmail.com</a></li>
+        <li><strong>Website:</strong> <a href="https://toonarmys.github.io/at2k-site/">https://toonarmys.github.io/at2k-site/</a></li>
+      </ul>
+    </section>
+
+    <section class="thai-summary" lang="th">
+      <h2>สรุปนโยบายความเป็นส่วนตัว (ภาษาไทย)</h2>
+      <p>
+        <strong>AT2K Shorts Studio</strong> เป็นเครื่องมือเผยแพร่วิดีโอภายในสำหรับช่อง <strong>AT2K มินิมอลความรู้ (@at2k.official)</strong>
+        เท่านั้น ไม่มีการเปิดให้ผู้ใช้ทั่วไปสมัครใช้งาน ไม่มีการเก็บข้อมูลส่วนบุคคลของผู้ชม และเว็บไซต์นี้ไม่มีคุกกี้ติดตามหรือโฆษณา
+        สิทธิ์การเชื่อมต่อ OAuth (Meta Graph API, TikTok Content Posting API, YouTube Data/Analytics API) ใช้เพื่ออัปโหลดวิดีโอของช่อง
+        ตรวจสอบสถานะ และอ่านสถิติช่องของตนเองเท่านั้น โดยโทเคนทั้งหมดถูกเก็บแบบ Local บนเครื่องผู้ดูแลช่อง ไม่มีการส่งต่อหรือขายข้อมูลให้บุคคลที่สาม
+        และสามารถเพิกถอนสิทธิ์หรือขอลบข้อมูลได้ตลอดเวลาตามขั้นตอนในหน้า <a href="data-deletion.html">Data Deletion</a>
+        หรือติดต่อ <a href="mailto:aek_toonarmy@hotmail.com">aek_toonarmy@hotmail.com</a>
+      </p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <span>&copy; 2026 AT2K มินิมอลความรู้ (@at2k.official) — AT2K Shorts Studio</span>
+      <div class="footer-links">
+        <a href="./">App Info</a>
+        <a href="privacy.html">Privacy Policy</a>
+        <a href="terms.html">Terms of Service</a>
+        <a href="data-deletion.html">Data Deletion</a>
+        <a href="mailto:aek_toonarmy@hotmail.com">Contact</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
